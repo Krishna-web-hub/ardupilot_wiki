@@ -110,6 +110,12 @@ main output signal (S) pins by motor number:
 -  Pin 2 = Motor 2 - - Pin 6 = Motor 6
 -  Pin 3 = Motor 3 - - Pin 7 = Motor 7
 -  Pin 4 = Motor 4 - - Pin 8 = Motor 8
+.. warning::
+    **Servo Rail Power is NOT Supplied by the Pixhawk**
+
+    The main output signal pins (Pins 1-4, etc.) are referred to as the **Servo Rail**. The Pixhawk does not provide power to this rail from the power port. To operate your **servos** and **RC receiver**, you **must** supply separate power (typically from an ESC's BEC or a dedicated UBEC) to the servo rail.
+
+    For full details on safe wiring and redundant power options, see the :ref:`Powering the Pixhawk <common-powering-the-pixhawk>` page.
 
 [/site]
 
